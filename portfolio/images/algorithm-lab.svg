@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270">
+  <defs><pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0v20" fill="none" stroke="#a6adfc" opacity=".2"/></pattern></defs>
+  <rect width="480" height="270" fill="#212544"/><rect width="480" height="270" fill="url(#g)"/>
+  <rect x="56" y="43" width="368" height="187" rx="13" fill="#141a30" stroke="#666d9c"/>
+  <path d="M56 77h368m-341 99h314m-314-30h314m-314-30h314m-314-25v103h314" fill="none" stroke="#374561"/>
+  <g fill="#a6adfc"><circle cx="74" cy="60" r="3"/><circle cx="86" cy="60" r="3"/><circle cx="98" cy="60" r="3"/></g>
+  <g fill="#7389d2"><rect x="105" y="159" width="29" height="35" rx="3"/><rect x="145" y="147" width="29" height="47" rx="3"/><rect x="185" y="132" width="29" height="62" rx="3"/><rect x="305" y="120" width="29" height="74" rx="3"/><rect x="345" y="102" width="29" height="92" rx="3"/></g>
+  <g fill="#83e8e6"><rect x="225" y="102" width="29" height="92" rx="3"/><rect x="265" y="145" width="29" height="49" rx="3"/></g>
+  <path d="M222 213h32m-32 0 5-4m-5 4 5 4m27-4-5-4m5 4-5 4" fill="none" stroke="#83e8e6" stroke-linecap="round"/>
+</svg>
